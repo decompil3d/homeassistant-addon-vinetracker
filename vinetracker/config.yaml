@@ -1,10 +1,9 @@
 slug: vinetracker
 name: VineTracker
-version: 1.12.4
+version: 1.13.0
 url: https://github.com/decompil3d/homeassistant-addon-vinetracker
 stage: experimental
-description:
-  Add a HomeAssistant panel to track Vine order ETVs
+description: Add a HomeAssistant panel to track Vine order ETVs
 arch:
   - armhf
   - armv7
@@ -12,6 +11,7 @@ arch:
   - amd64
   - i386
 image: decompil3d/image-{arch}-homeassistant-addon-vinetracker
+homeassistant: 2026.12.0
 homeassistant_api: true
 host_network: true
 ingress: true
